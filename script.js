@@ -1,4 +1,4 @@
-console.log("Grupp 16 script!!!!!!!!!!!!!!!!!!!!!! :)");
+console.log("Grupp 16 script Oscar Ljungdell och Nicolas Pallard");
 
 {
   let testA = "Test ett";
