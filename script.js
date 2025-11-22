@@ -53,15 +53,14 @@ Om typerna skiljer sig åt (string och number) blir resultatet alltid false.
 == gör en typkonvertering om det behövs.
 Det betyder att en string kan omvandlas till ett nummer för att jämförelsen ska stämma, t.ex. "3" blir 3.
 
-2.
-När ett uttryck står ensamt i en ternary-operator eller if-sats, behandlas det som true om det är truthy, 
+2. När ett uttryck står ensamt i en ternary-operator eller if-sats, behandlas det som true om det är truthy, 
 false om det är falsy, oavsett om det är ett boolean-värde eller inte. 
 Javascript tittar bara om värdet "a_test" är sant eller falskt, i det här fallet är det "undefined" så det visas som "falsy"
 
-3.
-NaN står för “Not a Number” och är aldrig lika med sig själv eller något annat, ett ogiltigt tal.
+3. NaN står för “Not a Number” och är aldrig lika med sig själv eller något annat, ett ogiltigt tal.
 Undefined betyder att en variabeln är skapad men inte tilldelad något värde.
 Null är en tilldelad variabel där värdet är tomt.
+
 */
 
 let name = "Mikaela";
